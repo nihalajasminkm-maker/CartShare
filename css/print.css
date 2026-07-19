@@ -1,0 +1,29 @@
+@media print{
+
+button{
+
+display:none;
+
+}
+
+body{
+
+background:white;
+
+}
+
+.card{
+
+box-shadow:none;
+
+border:none;
+
+}
+
+h1{
+
+color:black !important;
+
+}
+
+}

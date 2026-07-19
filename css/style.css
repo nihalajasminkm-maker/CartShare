@@ -1,0 +1,314 @@
+/* Google Font */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5f7fb;
+}
+
+/* Navbar */
+
+.navbar{
+box-shadow:0 3px 12px rgba(0,0,0,.15);
+}
+
+.navbar-brand{
+font-size:28px;
+font-weight:700;
+}
+
+/* Hero */
+
+.hero{
+
+background:linear-gradient(135deg,#4f46e5,#2563eb);
+
+min-height:90vh;
+
+display:flex;
+
+align-items:center;
+
+padding:60px 0;
+
+color:white;
+
+}
+
+.hero h1{
+
+font-size:52px;
+
+font-weight:700;
+
+margin-bottom:20px;
+
+}
+
+.hero p{
+
+font-size:20px;
+
+line-height:1.7;
+
+}
+
+/* Login Card */
+
+.login-card{
+
+border:none;
+
+border-radius:18px;
+
+background:white;
+
+color:#333;
+
+transition:.4s;
+
+}
+
+.login-card:hover{
+
+transform:translateY(-8px);
+
+box-shadow:0 20px 40px rgba(0,0,0,.2);
+
+}
+
+.login-card h3{
+
+font-weight:bold;
+
+color:#2563eb;
+
+}
+
+/* Form */
+
+.form-control{
+
+height:50px;
+
+border-radius:10px;
+
+}
+
+.form-control:focus{
+
+box-shadow:none;
+
+border:2px solid #2563eb;
+
+}
+
+/* Buttons */
+
+.btn{
+
+height:48px;
+
+font-weight:600;
+
+border-radius:10px;
+
+transition:.3s;
+
+}
+
+.btn-success:hover{
+
+transform:scale(1.03);
+
+}
+
+.btn-outline-primary:hover{
+
+transform:scale(1.03);
+
+}
+
+/* Feature Section */
+
+.feature-card{
+
+border:none;
+
+border-radius:15px;
+
+transition:.4s;
+
+cursor:pointer;
+
+}
+
+.feature-card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 15px 35px rgba(0,0,0,.18);
+
+}
+
+.feature-card i{
+
+transition:.4s;
+
+}
+
+.feature-card:hover i{
+
+transform:rotate(10deg) scale(1.15);
+
+}
+
+/* Footer */
+
+footer{
+
+margin-top:60px;
+
+}
+
+footer p{
+
+margin:0;
+
+}
+
+/* Animation */
+
+.hero h1{
+
+animation:slideLeft 1s;
+
+}
+
+.hero p{
+
+animation:slideLeft 1.2s;
+
+}
+
+.login-card{
+
+animation:slideRight 1s;
+
+}
+
+@keyframes slideLeft{
+
+from{
+
+opacity:0;
+
+transform:translateX(-80px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateX(0);
+
+}
+
+}
+
+@keyframes slideRight{
+
+from{
+
+opacity:0;
+
+transform:translateX(80px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateX(0);
+
+}
+
+}
+
+/* Responsive */
+
+@media(max-width:992px){
+
+.hero{
+
+text-align:center;
+
+}
+
+.hero h1{
+
+font-size:40px;
+
+}
+
+.login-card{
+
+margin-top:40px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.hero{
+
+padding:50px 20px;
+
+}
+
+.hero h1{
+
+font-size:32px;
+
+}
+
+.hero p{
+
+font-size:17px;
+
+}
+
+.feature-card{
+
+margin-bottom:25px;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.navbar-brand{
+
+font-size:22px;
+
+}
+
+.hero h1{
+
+font-size:28px;
+
+}
+
+}
